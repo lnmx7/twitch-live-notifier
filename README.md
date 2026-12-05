@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/twitch-live-notifier)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Twitch` `Notifications` `Streaming` `Bot` `Code`
 
 ## 🚀 Setup
