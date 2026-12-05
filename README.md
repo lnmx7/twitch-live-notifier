@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/twitch-live-notifier)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Twitch` `Notifications` `Streaming` `Bot` `Code`
+`Discord` `discord.js` `Twitch` `Notifications` `Streaming` `Bot` `Code`
 
 ## 🚀 Setup
 1. Create an app at https://dev.twitch.tv/console and put `TWITCH_ID` and `TWITCH_SECRET` in your environment variables
