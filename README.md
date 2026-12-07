@@ -2,7 +2,7 @@
 
 > Checks every minute whether the streamer started streaming and sends one notification to the channel you choose with the game name, viewer count and stream preview. Requires Node 18 or newer.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/twitch-live-notifier)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/twitch-live-notifier)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Twitch` `Notifications` `Streaming` `Bot` `Code`
@@ -33,6 +33,6 @@ See [`twitch-live.js`](twitch-live.js).
 يفحص كل دقيقة إذا كان الستريمر بدأ البث، ويرسل إشعار مرة واحدة في روم تحدده مع اسم اللعبة وعدد المشاهدين وصورة البث. يحتاج Node 18 أو أحدث.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/twitch-live-notifier/releases)
